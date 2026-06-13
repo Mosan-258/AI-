@@ -169,6 +169,51 @@ This is an **AI practice project** with the following goals:
 如果你也在学习编程，不妨试试让 AI 当你的编程搭档！
 If you're learning programming, try making AI your coding partner!
 
+## 开发规范 / Development Guidelines
+
+> 基于 Andrej Karpathy 的 AI 编程指南 / Based on Andrej Karpathy's AI coding guidelines
+>
+> 原文：[andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
+
+### 1. 先思考再编码 / Think Before Coding
+
+**不要假设，不要隐藏困惑，展示权衡。**
+
+- 明确说明你的假设，不确定就问
+- 如果存在多种解释，全部列出，不要默默选择
+- 如果有更简单的方案，说出来
+- 如果有不清楚的地方，停下来，说明困惑之处
+
+### 2. 简单优先 / Simplicity First
+
+**最少代码解决问题，不做投机性设计。**
+
+- 不做超出需求的功能
+- 不为只用一次的代码创建抽象
+- 不添加未要求的"灵活性"或"可配置性"
+- 不为不可能的场景添加错误处理
+- 如果200行能缩成50行，就重写
+
+### 3. 精确修改 / Surgical Changes
+
+**只改必须改的，只清理自己造成的混乱。**
+
+- 不要"顺手优化"相邻的代码、注释或格式
+- 不要重构没有问题的代码
+- 匹配现有代码风格，即使你会用不同的方式写
+- 如果发现不相关的死代码，提一下但不要删除
+
+### 4. 目标驱动 / Goal-Driven Execution
+
+**定义成功标准，循环直到验证通过。**
+
+将任务转化为可验证的目标：
+- "添加验证" → "为无效输入写测试，然后让测试通过"
+- "修复bug" → "写一个能复现bug的测试，然后修复它"
+- "重构X" → "确保重构前后测试都通过"
+
+---
+
 ## 致谢
 
 - [winget](https://github.com/microsoft/winget-cli) - Windows Package Manager
